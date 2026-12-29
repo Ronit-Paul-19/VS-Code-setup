@@ -1,0 +1,14 @@
+Extension list :-
+--------------
+1. C/C++ (full extension pack)
+2. Catppuccin theme
+3. Code runner
+4. Codex
+5. Competitive programming helper (cph)
+6. Custom UI style
+7. Live server
+8. Material Icon theme
+9. Material Product Icons
+10. Prettier Code Formatter
+11. Python (full extension pack)
+12. VSCode Neovim
